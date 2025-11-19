@@ -1,0 +1,246 @@
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* --- COLOR PALETTE --- */
+:root {
+    --primary-blue: #007bff; /* Main brand color */
+    --secondary-green: #28a745; /* Success/CTA color */
+    --text-dark: #333;
+    --text-light: #f4f4f9;
+    --background-light: #fff;
+    --background-grey: #f4f4f9;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--background-grey);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-blue);
+}
+
+.section-title {
+    font-size: 2.2em;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 10px;
+    color: var(--text-dark);
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 1.1em;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+/* Header & Navigation */
+header {
+    background-color: var(--background-light);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 15px 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--primary-blue);
+    font-size: 1.8em;
+    font-weight: 700;
+}
+
+/* ... (Navigation menu styles remain similar) ... */
+
+.cta-button {
+    background-color: var(--secondary-green);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 50px; /* Pill shape */
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #1e7e34;
+}
+
+.large-cta {
+    font-size: 1.2em;
+    padding: 15px 30px;
+}
+
+/* Hero Section */
+.hero-section {
+    background: url('placeholder-taxi-background.jpg') no-repeat center center/cover; 
+    background-color: #333; 
+    color: #fff;
+    padding: 120px 0;
+    position: relative;
+    display: flex; /* For better alignment */
+    align-items: center;
+}
+
+/* ... (Hero overlay and content styles remain similar) ... */
+
+/* Booking Widget styling remains similar but ensures it sits well */
+.booking-widget h3 {
+    color: var(--primary-blue);
+}
+
+.submit-btn {
+    background-color: var(--secondary-green);
+}
+.submit-btn:hover {
+    background-color: #1e7e34;
+}
+
+
+/* --- NEW SECTION STYLES --- */
+
+/* 1. How It Works Section */
+.how-it-works {
+    padding: 60px 0;
+    background-color: var(--background-light);
+}
+
+.step-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.step-card {
+    flex: 1;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: var(--background-grey);
+}
+
+.step-icon {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    border-radius: 50%;
+    background-color: var(--primary-blue);
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.step-card h3 {
+    color: var(--text-dark);
+    margin-bottom: 10px;
+}
+
+
+/* 2. Fleet Showcase Section */
+.fleet-showcase {
+    padding: 80px 0;
+    background-color: #f0f8ff; /* Light Blue background */
+}
+
+.fleet-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.fleet-card {
+    flex: 1;
+    background-color: var(--background-light);
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    padding-bottom: 20px;
+}
+
+.fleet-card h3 {
+    margin: 15px 0 5px;
+    color: var(--primary-blue);
+}
+
+/* Placeholder for Images - In a real site, this would be an actual image tag */
+.fleet-card > [class*="Image"] {
+    display: block;
+    height: 180px; 
+    background-color: #ccc; 
+    color: #666;
+    font-style: italic;
+    line-height: 180px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.details-link {
+    font-weight: 600;
+    color: var(--secondary-green);
+}
+
+
+/* 3. Detailed Value Props Section */
+.detailed-props {
+    padding: 80px 0;
+    background-color: var(--background-light);
+}
+
+.prop-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.prop-item {
+    text-align: center;
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.prop-item:hover {
+    background-color: #f9f9f9;
+}
+
+.prop-item .icon {
+    font-size: 2.5em; /* Would be an icon font/SVG */
+    color: var(--primary-blue);
+    margin-bottom: 10px;
+}
+
+.prop-item h4 {
+    font-size: 1.2em;
+    color: var(--text-dark);
+    margin-bottom: 5px;
+}
+
+.center-cta {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* Footer & Responsive Styles remain similar to the original */
+/* ... */

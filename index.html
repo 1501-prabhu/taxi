@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Transit | Austin's Peak Standard in Travel</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1 class="logo">APEX TRANSIT</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Fleet</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="#" class="cta-button">GET INSTANT FARE</a>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Austin's Peak Standard in Punctual Travel.</h2>
+                <p>Pre-book premium rides throughout the Greater Austin area. Fixed, upfront pricing guaranteed.</p>
+                <div class="booking-widget">
+                    <h3>Where are you going?</h3>
+                    <form id="bookingForm">
+                        <div class="input-group">
+                            <label for="pickup">Pickup Location</label>
+                            <input type="text" id="pickup" placeholder="Enter Pickup Address" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="dropoff">Drop-off Location</label>
+                            <input type="text" id="dropoff" placeholder="Enter Destination Address" required>
+                        </div>
+                        <div class="input-group half-width">
+                            <label for="date">Date</label>
+                            <input type="date" id="date" required>
+                        </div>
+                        <div class="input-group half-width">
+                            <label for="time">Time</label>
+                            <input type="time" id="time" required>
+                        </div>
+                        <button type="submit" class="submit-btn">CALCULATE PRICE</button>
+                    </form>
+                    <p id="fareEstimate" class="hidden"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">Ride with Apex in 3 Easy Steps</h2>
+            <div class="step-cards">
+                <div class="step-card">
+                    <span class="step-icon">1</span>
+                    <h3>Book Online</h3>
+                    <p>Use our quick form or mobile app to specify your route and schedule.</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-icon">2</span>
+                    <h3>Get Matched</h3>
+                    <p>We confirm your fixed fare and instantly assign a professional driver.</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-icon">3</span>
+                    <h3>Enjoy the Ride</h3>
+                    <p>Your clean, comfortable vehicle arrives on time. Sit back and relax.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="fleet-showcase">
+        <div class="container">
+            <h2 class="section-title">Our Premium Fleet</h2>
+            <p class="subtitle">Choose the perfect vehicle for your journey in Austin.</p>
+            
+            <div class="fleet-cards">
+                <div class="fleet-card">
+                    
+                    <h3>Executive Sedan</h3>
+                    <p>Ideal for airport travel and business meetings. Seats up to 3.</p>
+                    <a href="#" class="details-link">View Details &raquo;</a>
+                </div>
+                <div class="fleet-card">
+                    
+                    <h3>Luxury SUV</h3>
+                    <p>Spacious comfort for groups and extra luggage. Seats up to 6.</p>
+                    <a href="#" class="details-link">View Details &raquo;</a>
+                </div>
+                <div class="fleet-card">
+                    
+                    <h3>Group Van</h3>
+                    <p>Perfect for corporate events and large family trips. Seats up to 14.</p>
+                    <a href="#" class="details-link">View Details &raquo;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="value-props detailed-props">
+        <div class="container">
+            <h2 class="section-title">Why Apex Transit is Austin's Preferred Choice</h2>
+            
+            <div class="prop-grid">
+                <div class="prop-item">
+                    <div class="icon">[Image: Clock Icon]</div>
+                    <h4>Punctuality Guaranteed</h4>
+                    <p>We monitor flight times and traffic conditions to ensure you are never waiting.</p>
+                </div>
+                <div class="prop-item">
+                    <div class="icon">[Image: Star Icon]</div>
+                    <h4>5-Star Rated Drivers</h4>
+                    <p>Safety and professionalism are our top priority. Our drivers are licensed and highly rated.</p>
+                </div>
+                <div class="prop-item">
+                    <div class="icon">[Image: Credit Card Icon]</div>
+                    <h4>Transparent Pricing</h4>
+                    <p>Confirm your fare before you book. No hidden costs, ever.</p>
+                </div>
+                <div class="prop-item">
+                    <div class="icon">[Image: GPS/Map Icon]</div>
+                    <h4>24/7 Local Support</h4>
+                    <p>Our Austin-based team is available around the clock to assist with your bookings.</p>
+                </div>
+            </div>
+
+            <div class="center-cta">
+                <a href="#" class="cta-button large-cta">BOOK YOUR PREMIUM RIDE TODAY</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Apex Transit. All rights reserved. Servicing Greater Austin, TX.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a> |
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
